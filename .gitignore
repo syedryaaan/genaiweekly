@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+chroma_db/
+.DS_Store
+assessment_results.json
+data/*.pdf
+*.log
+.ruff_cache/
