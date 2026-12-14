@@ -2,6 +2,10 @@
 
 Ask questions about a text PDF and inspect the passages behind each answer. The included demo generates a fictional campus guide. Three questions have supporting evidence and two check whether the system abstains.
 
+## University handbook advisor
+
+The [University Academic & Hostel Policy Advisor](university-policy-rag/README.md) supports offline answers and page citations. Run its commands and tests from `university-policy-rag/` with your own authorized copy of the handbook. The demo below runs independently from the repository root.
+
 ## Run the demo
 
 Use Python 3.12. From the repository root on macOS or Linux, run
